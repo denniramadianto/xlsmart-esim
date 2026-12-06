@@ -1,0 +1,11 @@
+# *.har (capture berisi data pribadi — jangan pernah masuk repo)
+*.har
+*.har.json
+# Data lokal: order, QR, database nomor
+db/
+hasil/
+out/
+# Lainnya
+node_modules/
+.env
+.DS_Store
